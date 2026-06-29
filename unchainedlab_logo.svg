@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 256 256" role="img" aria-label="UnchainedLab">
+  <defs>
+    <linearGradient id="ulGrad" x1="40" y1="128" x2="216" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7B2FF7"/>
+      <stop offset="0.5" stop-color="#5C53F2"/>
+      <stop offset="1" stop-color="#2D7FF9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Black disc background -->
+  <circle cx="128" cy="128" r="126" fill="#070709"/>
+  <!-- Gradient ring -->
+  <circle cx="128" cy="128" r="121" fill="none" stroke="url(#ulGrad)" stroke-width="3"/>
+
+  <!-- Crown -->
+  <g fill="url(#ulGrad)">
+    <path d="M78,108 L82,86 L93,108 L105,70 L116,108 L128,54 L140,108 L151,70 L163,108 L174,86 L178,108
+             L178,123 L78,123 Z"/>
+    <circle cx="82" cy="82" r="4.4"/>
+    <circle cx="105" cy="66" r="4.6"/>
+    <circle cx="128" cy="50" r="5"/>
+    <circle cx="151" cy="66" r="4.6"/>
+    <circle cx="174" cy="82" r="4.4"/>
+  </g>
+  <!-- Crown band separator -->
+  <rect x="80" y="116" width="96" height="3" rx="1.5" fill="#070709" opacity="0.55"/>
+
+  <!-- UNCHAINED -->
+  <text x="128" y="172" text-anchor="middle"
+        font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900"
+        font-size="40" letter-spacing="1.5" fill="#F4F5F8">UNCHAINED</text>
+
+  <!-- Divider -->
+  <rect x="78" y="184" width="100" height="3.4" rx="1.7" fill="url(#ulGrad)"/>
+
+  <!-- LAB -->
+  <text x="128" y="212" text-anchor="middle"
+        font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900"
+        font-size="26" letter-spacing="6" fill="url(#ulGrad)">LAB</text>
+</svg>
